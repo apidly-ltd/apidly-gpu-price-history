@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Apidly GPU price history"
+type: dataset
+authors:
+  - name: "APIDLY LTD"
+    website: "https://apidly.com"
+license: CC-BY-4.0
+url: "https://apidly.com/pricing/history"
+repository-code: "https://github.com/apidly-ltd/apidly-gpu-price-history"
+keywords: [gpu, cloud gpu, pricing, price history, open data]

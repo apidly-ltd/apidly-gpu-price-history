@@ -1,0 +1,27 @@
+name: Refresh price history
+
+on:
+  schedule:
+    - cron: "40 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the published CSV
+        run: curl -fsS --retry 3 https://apidly.com/api/public/price-history.csv -o data/price-history.csv
+      - name: Validate
+        run: python3 scripts/validate.py
+      - name: Commit when the data changed
+        run: |
+          if git diff --quiet; then echo "No change"; exit 0; fi
+          git config user.name "apidly-bot"
+          git config user.email "noreply@apidly.com"
+          git add data/price-history.csv
+          git commit -m "Data: price history to $(tail -n1 data/price-history.csv | cut -d, -f1)"
+          git push
