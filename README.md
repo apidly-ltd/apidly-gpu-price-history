@@ -33,21 +33,21 @@ python3 scripts/validate.py   # prints: OK: <n> rows
 | `gpu_count` | GPUs per server (1 in this file) |
 | `min_price_per_hour_usd` | Lowest hourly price that day, in US dollars |
 
-## Latest day (2026-12-16), a selection
+## Latest complete day (2026-12-25), a selection
 
 | GPU | From, per hour |
 |---|---:|
-| RTX 3090 | $0.43 |
-| RTX 4090 | $0.84 |
-| RTX A6000 | $1.01 |
-| RTX 5090 | $1.22 |
-| L40S | $1.33 |
-| A100 SXM4 | $1.41 |
-| H100 SXM | $4.87 |
-| H200 | $9.34 |
-| B200 | $17.34 |
+| RTX 3090 | $0.40 |
+| RTX 4090 | $0.77 |
+| RTX A6000 | $1.05 |
+| RTX 5090 | $1.17 |
+| L40S | $1.47 |
+| A100 SXM4 | $1.42 |
+| H100 SXM | $3.46 |
+| H200 | $7.99 |
+| B200 | $15.82 |
 
-73 GPU families on that day, 90 across the whole file. Live prices change during the day; for the current price of each configuration use `https://apidly.com/pricing.json`.
+75 GPU families on that day, 92 across the whole file. Live prices change during the day; for the current price of each configuration use `https://apidly.com/pricing.json`.
 
 ## How the numbers are produced
 

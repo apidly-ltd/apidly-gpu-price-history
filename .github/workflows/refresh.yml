@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download the published CSV
         run: |
-          curl -fsS --max-time 60 --retry 5 --retry-all-errors --retry-delay 60 \
+          curl -fsS --max-time 60 --retry 4 --retry-all-errors --retry-delay 45 \
             -A "apidly-gpu-price-history/1.0 (+https://github.com/apidly-ltd/apidly-gpu-price-history)" \
             https://apidly.com/api/public/price-history.csv -o data/price-history.csv
       - name: Validate
